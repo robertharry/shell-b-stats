@@ -108,11 +108,11 @@ a{color:var(--accent)}
 [hidden]{display:none!important}
 html[data-theme=stockport-a]{--accent:#1d5fbf;--win:#1d5fbf}
 html[data-theme=stockport-c]{--accent:#a77b00;--win:#a77b00}
-html[data-theme=tameside]{--accent:#c2410c;--win:#c2410c}
+html[data-theme=tameside]{--accent:#c2410c}
 @media(prefers-color-scheme:dark){
   html[data-theme=stockport-a]{--accent:#6aa5f5;--win:#6aa5f5}
   html[data-theme=stockport-c]{--accent:#f2c94c;--win:#f2c94c}
-  html[data-theme=tameside]{--accent:#f08a4b;--win:#f08a4b}
+  html[data-theme=tameside]{--accent:#f08a4b}
 }
 @media(max-width:620px){
   main{padding:20px 14px 48px}
