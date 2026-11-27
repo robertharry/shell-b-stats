@@ -92,5 +92,21 @@
       "A. Wiza",
       "Anna Wiza"
     ]
+  },
+  "julia-graham": {
+    "name": "Julia Graham",
+    "gender": "F",
+    "aliases": [
+      "J. Graham",
+      "Julia Graham"
+    ]
+  },
+  "james-kee": {
+    "name": "James Kee",
+    "gender": "M",
+    "aliases": [
+      "J. Kee",
+      "James Kee"
+    ]
   }
 }
